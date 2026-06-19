@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --color-lumio-purple: #534ab7;
+  --color-lumio-purple-dark: #423a92;
+  --color-lumio-teal: #1d9e75;
+  --color-lumio-teal-dark: #167a5b;
+  --color-lumio-coral: #d85a30;
+  --color-lumio-ink: #15131f;
+  --color-lumio-paper: #f7f5f2;
+
+  --background: var(--color-lumio-paper);
+  --foreground: var(--color-lumio-ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-purple: var(--color-lumio-purple);
+  --color-purple-dark: var(--color-lumio-purple-dark);
+  --color-teal: var(--color-lumio-teal);
+  --color-teal-dark: var(--color-lumio-teal-dark);
+  --color-coral: var(--color-lumio-coral);
+  --color-ink: var(--color-lumio-ink);
+  --color-paper: var(--color-lumio-paper);
+
+  --font-display: var(--font-display-current);
+  --font-body: var(--font-body-current);
+}
+
+/* English locale: DM Serif Display headlines, Plus Jakarta Sans body */
+html.font-en {
+  --font-display-current: var(--font-dm-serif), serif;
+  --font-body-current: var(--font-plus-jakarta), sans-serif;
+}
+
+/* Persian locale: Vazirmatn for both — Clash Display/Inter have no Persian glyphs */
+html.font-fa {
+  --font-display-current: var(--font-vazirmatn), sans-serif;
+  --font-body-current: var(--font-vazirmatn), sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}

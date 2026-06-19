@@ -1,0 +1,136 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "kids": "Kids AI",
+    "about": "About",
+    "login": "Log in",
+    "signup": "Sign up",
+    "dashboard": "My account",
+    "logout": "Log out",
+    "bookNow": "Book a session"
+  },
+  "home": {
+    "eyebrow": "AI for every mind",
+    "headline": "AI you understand — not AI you fear",
+    "subheadline": "I analyze data, build stories — so AI is never confusing again.",
+    "ctaPrimary": "Book a consulting session",
+    "ctaSecondary": "See services",
+    "trustEyebrow": "Backed by real experience",
+    "trustHeadline": "5 years of AI research + 4 years of data analysis",
+    "trustBody": "The bridge between AI theory and real-world impact — for you or your business.",
+    "servicesEyebrow": "How I can help",
+    "servicesHeadline": "Services that start with theory and end with results",
+    "aboutEyebrow": "Get to know me",
+    "aboutHeadline": "Someone who speaks both research and plain language",
+    "aboutBody": "After years of research and hands-on data analysis, I learned that the best AI is the kind regular people can actually understand. That's exactly what I do here.",
+    "aboutCta": "Learn more",
+    "finalCtaHeadline": "If you've always said 'I need to learn AI' — now's the time",
+    "finalCtaBody": "Send a message or book a consulting session directly.",
+    "finalCtaButton": "Let's start"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "headline": "From consulting to ready-made tools",
+    "subheadline": "Every service is built with the same goal: make AI understandable and usable.",
+    "comingSoon": "Coming soon",
+    "learnMore": "Learn more",
+    "bookNow": "Book now",
+    "consulting": {
+      "title": "AI Consulting",
+      "description": "A focused one-hour 1:1 session to find out exactly how AI can help you or your business."
+    },
+    "dataAnalysis": {
+      "title": "Data Analysis",
+      "description": "I turn your data into a clear, usable story."
+    },
+    "customProjects": {
+      "title": "Custom Projects",
+      "description": "Building an AI tool or solution built around your exact needs."
+    },
+    "courses": {
+      "title": "Online Courses",
+      "description": "Step-by-step AI learning — no technical background required."
+    }
+  },
+  "consulting": {
+    "eyebrow": "AI Consulting",
+    "headline": "One hour that makes your AI path clear",
+    "description": "This session is for people who know AI matters but don't know where to start. In one focused 1:1 hour, in plain language with real examples, we figure out exactly how AI applies to you or your business.",
+    "durationLabel": "Session length",
+    "duration": "60 minutes",
+    "priceLabel": "Price",
+    "whatYouGetHeadline": "What you get",
+    "whatYouGet": [
+      "A clear look at where you are now and where AI can help",
+      "Real, actionable examples — not heavy theory",
+      "A simple roadmap for your next step"
+    ],
+    "selectSlot": "Pick an available time",
+    "noSlots": "No open slots right now — more will be added soon.",
+    "loginRequired": "Log in to book a session",
+    "bookButton": "Continue to payment",
+    "comingSoonNote": "Other services (data analysis, custom projects, courses) are coming soon."
+  },
+  "kids": {
+    "eyebrow": "Coming soon",
+    "headline": "AI for Kids",
+    "body": "We're designing a simple, playful learning track so kids get curious about AI early — not afraid of it.",
+    "cta": "Get in touch to hear when it launches"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "headline": "The bridge between AI theory and real-world impact",
+    "bodyPlaceholder": "5 years of academic AI research and 4 years of hands-on data analysis — this combination lets me not just understand AI, but make it simple for real people. (Full bio and photo coming soon.)",
+    "valuesHeadline": "The values behind my work",
+    "values": [
+      { "title": "Clarity", "body": "If I can't explain it simply, I haven't understood it well enough." },
+      { "title": "Humanity", "body": "Data is a tool, not a goal. The goal is a smile on people's faces." },
+      { "title": "Excitement", "body": "After every session, I want you to feel like a new world opened up." },
+      { "title": "Accessibility", "body": "AI shouldn't be a privilege for a select few." },
+      { "title": "Honesty", "body": "When I don't have the answer, I say so. When something's beyond my scope, I refer you." }
+    ]
+  },
+  "auth": {
+    "signup": {
+      "headline": "Create your account",
+      "body": "Sign up to book a consulting session.",
+      "fullName": "Full name",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Create account",
+      "haveAccount": "Already have an account?",
+      "loginLink": "Log in"
+    },
+    "login": {
+      "headline": "Log in",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Log in",
+      "noAccount": "Don't have an account?",
+      "signupLink": "Sign up",
+      "forgotPassword": "Forgot your password?"
+    },
+    "resetPassword": {
+      "headline": "Reset your password",
+      "email": "Email",
+      "submit": "Send reset link"
+    }
+  },
+  "dashboard": {
+    "headline": "My bookings",
+    "upcoming": "Upcoming sessions",
+    "past": "Past sessions",
+    "empty": "You haven't booked a session yet.",
+    "status": {
+      "pending_payment": "Pending payment",
+      "paid": "Paid",
+      "confirmed": "Confirmed",
+      "cancelled": "Cancelled"
+    }
+  },
+  "footer": {
+    "tagline": "AI you understand and love.",
+    "rights": "All rights reserved."
+  }
+}
